@@ -1,0 +1,48 @@
+﻿# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+
+# Next.js / build
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+
+# Local databases and logs
+*.sqlite
+*.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local user data and uploaded assets
+.storage/
+.local/
+uploads/
+
+# Local-only prototype and temporary backups
+/legacy/
+*.backup
+*.backup.*
+*.bak
+
+*.backup*
