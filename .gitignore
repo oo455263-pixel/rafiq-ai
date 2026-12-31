@@ -34,15 +34,15 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Local user data and uploaded assets
+# Local user data and uploads
 .storage/
 .local/
 uploads/
 
-# Local-only prototype and temporary backups
+# Local-only prototype and backups
 /legacy/
-*.backup
-*.backup.*
+*.backup*
 *.bak
 
-*.backup*
+# Vercel
+.vercel/
